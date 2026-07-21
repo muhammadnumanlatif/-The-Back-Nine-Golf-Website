@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amenities | The Back Nine Golf</title>
+  <meta name="description" content="Explore our world-class amenities including The Clubhouse, Pro Shop, Gourmet Dining, and Practice Facilities.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="global-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">The Back Nine</a>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="mobile-menu-icon"></span>
+      </button>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="amenities.html" class="nav-link active">Amenities</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="btn btn-primary" style="padding: 0.8rem 2.4rem; margin-left: 1.6rem;">Book a Tee Time</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="text-center mb-8">Beyond the Green</h1>
+        
+        <!-- Feature 1 -->
+        <div class="feature-band mb-8" style="border-radius: 12px;">
+          <div class="feature-content" style="padding: 4.8rem;">
+            <h2>The Clubhouse</h2>
+            <p>A modern, inviting space to relax, socialize, and unwind after your round. Designed with warm woods and panoramic views of the 18th hole, it is the heart of our community.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800" alt="Inside the modern clubhouse" class="feature-image">
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-band feature-reverse mb-8" style="background-color: var(--color-surface); color: var(--text-primary); border-radius: 12px; box-shadow: var(--shadow-card);">
+          <div class="feature-content" style="padding: 4.8rem; color: var(--text-primary);">
+            <h2 style="color: var(--color-starbucks-green);">Pro Shop</h2>
+            <p style="color: var(--text-secondary);">Premium gear and apparel from top brands for every golfer. Our expert staff provides custom fittings and personalized advice to elevate your game.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1596766442654-20a28f8045f2?auto=format&fit=crop&q=80&w=800" alt="Golf clubs in a bag" class="feature-image">
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-band mb-8" style="border-radius: 12px;">
+          <div class="feature-content" style="padding: 4.8rem;">
+            <h2>Gourmet Dining</h2>
+            <p>Gourmet cuisine, handcrafted beverages, and artisanal coffee blends served in a cozy atmosphere. Enjoy farm-to-table seasonal menus perfect for any occasion.</p>
+            <div class="mt-4"><a href="#" class="btn btn-white">View Menu</a></div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800" alt="Gourmet dining and coffee" class="feature-image">
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-band feature-reverse mb-8" style="background-color: var(--color-surface); color: var(--text-primary); border-radius: 12px; box-shadow: var(--shadow-card);">
+          <div class="feature-content" style="padding: 4.8rem; color: var(--text-primary);">
+            <h2 style="color: var(--color-starbucks-green);">Practice Facilities</h2>
+            <p style="color: var(--text-secondary);">State-of-the-art driving range, chipping area, and putting greens. Hone your skills with our advanced tracking technology and dedicated instruction zones.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1593111774240-d529f12cb416?auto=format&fit=crop&q=80&w=800" alt="Golfer practicing" class="feature-image">
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>The Back Nine Golf</h3>
+          <p class="text-white-soft">123 Fairway Drive<br>Golf City, GC 12345</p>
+          <p class="text-white-soft mt-4">info@thebackninegolf.com<br>(555) 123-4567</p>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Stay Connected</h3>
+          <p class="text-white-soft">Join our newsletter for the latest updates and exclusive offers.</p>
+          <div style="display:flex; gap: 8px; margin-top: 16px;">
+            <input type="email" placeholder="Your email address" class="form-control" style="border: none;">
+            <button class="btn btn-primary" style="padding: 1.2rem 1.6rem;">Sign Up</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="text-white-soft mb-0">&copy; 2026 The Back Nine Golf. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

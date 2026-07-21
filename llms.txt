@@ -1,0 +1,22 @@
+# The Back Nine Golf
+
+**The Back Nine Golf** is a premier golf club offering the finest golfing, community, and relaxation. Our goal is to provide a modern, luxury experience for players of all levels while fostering a welcoming community.
+
+## Core Services & Amenities
+- **Golf Courses**: Designed for challenge and scenic beauty, harmonizing with the local ecosystem.
+- **The Clubhouse**: A modern, inviting space to relax and socialize.
+- **Pro Shop**: Premium gear and apparel with expert custom fitting.
+- **Gourmet Dining**: Farm-to-table cuisine, handcrafted beverages, and artisanal coffee blends.
+- **Practice Facilities**: State-of-the-art driving range, chipping area, and putting greens.
+
+## Membership Options
+We offer three tiers of membership:
+- **Standard ($350/mo)**: Full course access on weekdays, practice facility access, 10% Pro Shop discount.
+- **Premium ($650/mo)**: Unrestricted course access, weekend priority, 4 guest passes/year, 15% Pro Shop discount.
+- **Executive ($1,200/mo)**: All Premium benefits plus unlimited guest passes, exclusive clubhouse events, and concierge bag service.
+
+## Contact Information
+- **Address**: 123 Fairway Drive, Golf City, GC 12345
+- **Phone**: (555) 123-4567
+- **Email**: info@thebackninegolf.com
+- **Operating Hours**: Course (Sunrise to Sunset), Clubhouse (7AM-10PM), Pro Shop (7AM-6PM).

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | The Back Nine Golf</title>
+  <meta name="description" content="Get in touch with The Back Nine Golf to book a tee time, inquire about membership, or ask any questions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="global-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">The Back Nine</a>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle menu">
+        <span class="mobile-menu-icon"></span>
+      </button>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="amenities.html" class="nav-link">Amenities</a>
+        <a href="membership.html" class="nav-link">Membership</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <a href="contact.html" class="btn btn-primary" style="padding: 0.8rem 2.4rem; margin-left: 1.6rem;">Book a Tee Time</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="text-center mb-8">Contact Us</h1>
+        
+        <div class="grid grid-2">
+          
+          <!-- Contact Form -->
+          <div class="card">
+            <h2 style="font-size: 2.4rem; margin-bottom: 2.4rem;">Send us a message</h2>
+            <form action="#" method="POST">
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" id="name" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label for="inquiryType" class="form-label">Inquiry Type</label>
+                <select id="inquiryType" class="form-control" required>
+                  <option value="tee-time">Tee Time Booking</option>
+                  <option value="membership">Membership Application</option>
+                  <option value="events">Private Events</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" rows="5" class="form-control" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+            </form>
+          </div>
+
+          <!-- Location Info -->
+          <div>
+            <div class="card mb-4" style="background-color: var(--color-house-green); color: var(--text-white);">
+              <h2 style="font-size: 2.4rem; color: var(--text-white); margin-bottom: 2.4rem;">Visit Us</h2>
+              <p><strong>Address:</strong><br>123 Fairway Drive<br>Golf City, GC 12345</p>
+              <p><strong>Phone:</strong><br>(555) 123-4567</p>
+              <p><strong>Email:</strong><br>info@thebackninegolf.com</p>
+              <h3 style="color: var(--color-gold); font-size: 1.6rem; margin-top: 2.4rem;">Hours of Operation</h3>
+              <p style="color: var(--text-white-soft);">
+                Course: Sunrise to Sunset<br>
+                Clubhouse: 7:00 AM - 10:00 PM<br>
+                Pro Shop: 7:00 AM - 6:00 PM
+              </p>
+            </div>
+            
+            <!-- Map Placeholder -->
+            <div style="width: 100%; height: 300px; background-color: #e5e5e5; border-radius: var(--radius-card); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative;">
+              <p style="color: var(--text-secondary); font-weight: 600; z-index: 1;">Interactive Map Area</p>
+              <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=800" alt="Map View" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>The Back Nine Golf</h3>
+          <p class="text-white-soft">123 Fairway Drive<br>Golf City, GC 12345</p>
+          <p class="text-white-soft mt-4">info@thebackninegolf.com<br>(555) 123-4567</p>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="amenities.html">Amenities</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Stay Connected</h3>
+          <p class="text-white-soft">Join our newsletter for the latest updates and exclusive offers.</p>
+          <div style="display:flex; gap: 8px; margin-top: 16px;">
+            <input type="email" placeholder="Your email address" class="form-control" style="border: none;">
+            <button class="btn btn-primary" style="padding: 1.2rem 1.6rem;">Sign Up</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="text-white-soft mb-0">&copy; 2026 The Back Nine Golf. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
